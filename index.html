@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        .box {
+            float: left;
+            width: 30%;
+            padding: 50px;
+        }
+        .clearfix::after{
+            content: "";
+            clear: both;
+            display: table; 
+        } 
+    </style>
+</head>
+<body>
+    <h3>Grid of Boxes</h3>
+    <p>Float Boxes side by side</p>
+
+    <div class="clearfix">
+        <div class="box" style="background-color: red;">
+            <p>Some <br> Text <br>inside <br>the <br>box</p>
+        </div>
+        <div class="box" style="background-color: purple;">
+            <p>Some <br> Text <br>inside <br>the <br>box</p>
+        </div>
+        <div class="box" style="background-color: blue;">
+            <p>Some <br> Text <br>inside <br>the <br>box</p>
+        </div>
+    </div>
+</body>
+</html>
